@@ -1,0 +1,5 @@
+pertanyaan,hasil
+Kemampuan model membedakan kelas,"ROC-AUC sebesar **0.543**. Pada data uji ini, model **belum menunjukkan pemisahan kelas yang baik** berdasarkan anomaly score. F1-score pada threshold prediksi yang digunakan adalah **0.624**."
+Perbandingan median anomaly score,"**Ya.** Median anomaly score abnormal (**0.0416**) lebih tinggi daripada normal (**0.0210**), dengan selisih **0.0206**."
+Jumlah abnormal terdeteksi,"Model berhasil mendeteksi **44 dari 50** rekaman abnormal (88.0%), sedangkan **6** rekaman abnormal tidak terdeteksi (false negative)."
+Fitur dengan perbedaan terbesar,Fitur dengan perbedaan terstandarisasi terbesar adalah **RMS_mean** (|Cohen's d| = **4.763**). Rata-rata fitur ini pada kelas abnormal (0.0112) lebih tinggi dibanding kelas normal (0.0104).
