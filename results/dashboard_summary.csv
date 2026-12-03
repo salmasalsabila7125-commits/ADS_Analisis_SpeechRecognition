@@ -1,0 +1,2 @@
+machine,section,train_domain,test_domain,n_train_normal,n_test,n_test_normal,n_test_abnormal,accuracy,precision,recall,f1,roc_auc,true_normal,false_alarm,missed_anomaly,detected_anomaly
+Fan,section_00,source,target,500,100,50,50,0.47,0.4835164835164835,0.88,0.624113475177305,0.5432,3,47,6,44

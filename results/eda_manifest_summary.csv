@@ -1,0 +1,7 @@
+split,label,domain,jumlah
+test,abnormal,source,50
+test,abnormal,target,50
+test,normal,source,50
+test,normal,target,50
+train,normal,source,990
+train,normal,target,10

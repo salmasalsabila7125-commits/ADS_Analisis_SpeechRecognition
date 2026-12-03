@@ -1,0 +1,5 @@
+,RMS_mean,RMS_mean,RMS_mean,RMS_mean,ZCR_mean,ZCR_mean,ZCR_mean,ZCR_mean,Centroid_mean,Centroid_mean,Centroid_mean,Centroid_mean,Bandwidth_mean,Bandwidth_mean,Bandwidth_mean,Bandwidth_mean,Rolloff_mean,Rolloff_mean,Rolloff_mean,Rolloff_mean,Flatness_mean,Flatness_mean,Flatness_mean,Flatness_mean
+,count,mean,median,std,count,mean,median,std,count,mean,median,std,count,mean,median,std,count,mean,median,std,count,mean,median,std
+label,,,,,,,,,,,,,,,,,,,,,,,,
+abnormal,50,0.0112,0.0111,0.0002,50,0.068,0.0661,0.0087,50,1360.4883,1351.3051,148.7913,50,1671.3565,1689.0832,133.4625,50,2900.8157,2922.1995,399.3405,50,0.0156,0.0144,0.0067
+normal,50,0.0104,0.0104,0.0001,50,0.0611,0.0597,0.0099,50,1363.0339,1320.7717,117.7065,50,1729.0607,1724.4145,77.3692,50,3052.5938,3041.6084,271.411,50,0.0146,0.0129,0.0051
